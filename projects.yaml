@@ -19,6 +19,12 @@ projects:
     description: "The conversation page (/hangout/): meet characterized project agents and talk with them; also renders character dialogue."
     roles: {conversation-page: true, dialogue-renderer: true}
     because: [braindumps/episodes/mystyle/braindump.md]
+  - project: agdevgui
+    source: https://github.com/iwaag/pj-agdevgui.git
+    commit: 5a81c8dd49d9ea8025e855c6d0a257d4495f70c0
+    description: "The workflow editor's browser page (/wfe/) and its embeddable graph (/wfe/embed/graph.js); fills editor-page for a headless core."
+    roles: {editor-page: true}
+    because: [braindumps/episodes/agdev/braindump.md]
   - project: summoner
     source: https://github.com/iwaag/pj-summoner.git
     commit: 42582c0346638f986a8990d2cb68566c3265e924

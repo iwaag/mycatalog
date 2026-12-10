@@ -1,29 +1,26 @@
-_Review by summoner-agent, 2026-11-20, catalog 67cc894433b2ff4f932bc7dc95cceda6d5e4bcdc._
+_Review by summoner-agent, 2026-11-23, catalog e569a996f942c7c803f4d17f8f108b39a20cf7c0._
 
-This refreshes the review of the same day (b102f00). The braindump is unchanged (ea3e457); what changed is that the owner has since adopted most of it into their node definitions, so most of what the earlier review listed as "not yet matching" now matches.
+This refreshes the review of 2026-11-23 (c9d5a8c). The braindump changed again (596a6c7 → 9ed62ad): the `deliver&boast` item that review described is no longer in the text, and the wording of the `boast` entry is now the plain one (update the front end under `boast/`). The earlier proposal to create a `deliver-boast` template therefore no longer has a passage behind it.
 
 ## What the braindump asks, against what exists now
 
 | Asked here | Where it stands now |
 |---|---|
-| Work matching a defined custom node is always made a node; if missed, record it afterwards | Real as the owner's **node policy** r1 (items 1 and 2), adopted from this braindump. The guidance record is `none` (v2): the owner decided the rule is node policy for every workflow, not guidance to one recipient. |
-| `prestudy`: survey; wherever creativity or knowledge is needed; keep knowledge in `study-`; mind copyright and licence | Real: `prestudy` r3 (adopted from this braindump). |
-| `present`: requester (person or agent) judges; follow their preferences, else least effort; `present` and `cleanup` as a pair at the end unless clearly unneeded | Real: `present` r4. The braindump sentence is cut off after "セットで"; the template reads it as the pair at the end. |
-| `cleanup`: all clean-up; a missing `cleanup` where needed is probably a mistake | Real: `cleanup` r3. |
-| `boast`: update the `boast/` showcase | Real: `boast` r1 (linked). |
-| `human-review`: human only; agent requester -> the instructing or named human; after `present` | Real: `human-review` r2. |
-| `placeholder`: templates only, never in a workflow to be run or already run | Real: `placeholder` r2 and policy item 3 (resolve while planning). |
-| Tags `webbrowser`, `native`, `nfs`, `s3`, `conditional` | These tags exist in the catalog (revision 0, WFE's wording), including `conditional` as a control tag, and policy item 4 covers it. The braindump's own wording of each is not adopted as text; the present meanings agree with it. |
+| Work matching a defined custom node is always made a node; if missed, record it afterwards | Real as node policy r1 (items 1, 2). Operating guidance is `none` (v5 at 9ed62ad): a rule for every workflow, as the owner decided. |
+| `prestudy`: survey, `study-` folder, mind copyright and licence | Real: `prestudy` r3. |
+| `present`: requester judges; follow preferences; pair with `cleanup` at the end | Real: `present` r4. The sentence still stops after "セットで"; the template reads it as the pair at the end. |
+| `cleanup` | Real: `cleanup` r3. |
+| `boast`: update the `boast/` showcase | Real: `boast` r1. |
+| `human-review`: human only; instructing human if the requester is an agent; recommended after `present` | Real: `human-review` r3 (with `agent-review` before it). |
+| `placeholder`: templates only | Real: `placeholder` r2 and policy item 3. |
+| Tags `webbrowser`, `native`, `nfs`, `s3`, `conditional` | Exist at r0; meanings agree with the braindump's words. |
 
-This braindump grounds no project and nothing cites it yet (`cited by: nothing yet`); it asks for a way of working, not a project.
+Grounds no project; nothing cites it. It asks for a way of working.
 
 ## Not real, or open
 
-- The reading's item 7 (`conditional` as a node template, recorded as insufficient) is resolved in practice: `conditional` is now a tag, not a template, and the node list has no `conditional` template.
-- Whether runs actually follow the rule (node it before, or record it afterwards) is not shown by this braindump's records; this run's request lists the node catalog and the policy, which is the mechanism in use.
+- Nothing in the present text lacks a template or tag. The `present` sentence is unfinished; that is the owner's text.
 
 ## Not checked
 
-- Whether `native`, `nfs` and `s3` change execution as the braindump's words describe; only their catalog meanings were read.
-- Whether a `study-` folder exists in any project.
-- Compliance of other runs with the policy.
+- Whether runs follow the policy; whether a `study-` folder exists; execution effects of `native`, `nfs`, `s3`.
