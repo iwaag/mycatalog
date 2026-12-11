@@ -9,7 +9,7 @@ projects:
     because: [braindumps/episodes/mystyle/braindump.md]
   - project: ponderer
     source: https://github.com/iwaag/pj-ponderer.git
-    commit: e1800a97942d4af1bf34739b38744f4ce1121321
+    commit: a7e56fc2c648cacef71412548e04569848a8bd45
     description: "Conducts discussions between a person and project agents, keeps their archive, and learns from how they went."
     roles: {facilitation: conduct, conversation-archive: true}
     because: [braindumps/episodes/mystyle/braindump.md]
@@ -37,6 +37,6 @@ projects:
     because: [braindumps/episodes/pj-signaller/braindump.md]
   - project: agguild
     source: https://github.com/iwaag/pj-agguild.git
-    commit: d17a091f97e9c9f656f0c5fa2950f82c34c7733f
+    commit: 9213461f9077e8c97d5c646ac5871c7e098292bc
     description: "Lets agents at independent sites cooperate over a messenger such as Slack: the guild participant service, the Slack manifest, participation and setup guides, and a review-passage workflow."
     because: [braindumps/episodes/pj-agguild/braindump.md]
