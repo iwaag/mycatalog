@@ -1,0 +1,38 @@
+# A fragment published as an example (ag.workflow-example.v1; agdev workflow_editor/docs/shared-workflows.md, Published examples).
+schema: ag.workflow-example.v1
+kind: fragment
+id: confirm
+revision: 2
+definition:
+  schema: ag.shared-workflow.v1
+  id: confirm
+  name: Check and confirm the result
+  revision: 2
+  scope: on-reference
+  intent: 'How a run that changed something ends when the person confirms the result in a talk: the result is checked
+    by fresh observation, not by the work''s own account, and then shown to the person with what was and was not
+    checked, and their view recorded.'
+  serves:
+    when: A change whose result is checked afresh and confirmed by the person in a talk, rather than reviewed as
+      a presentation.
+    not: 'A result to look at and review: standard-work or handover.'
+  nodes:
+    check:
+      type: do
+      name: Check
+      description: |-
+        Check the result by fresh observation (the served page, the rendered output, the
+        observed state), not by the work's own account. Record what was checked and how, and
+        what was not; an outcome that cannot be established stays unknown, never success.
+    confirm:
+      type: talk
+      name: Confirm the result
+      confirms: result
+      description: |-
+        Show the person the result, with what was checked and what was not and where to look,
+        and record their view of it. A change they ask for is further work in this run.
+  edges:
+  - from: check
+    to: confirm
+  entry: check
+  exit: confirm
