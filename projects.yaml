@@ -3,7 +3,7 @@ owner: iwaag
 projects:
   - project: warden
     source: https://github.com/iwaag/pj-warden.git
-    commit: 688687c9208379737a55272094cdf3228c7068f8
+    commit: 58ae553bd3bc6eef725816ccfb647e08c36a1f84
     description: "System operations: recovers runs the observer finds interrupted or stuck, and coordinates which queued work starts where."
     roles: {recovery: recover, coordination: coordinate}
     because: [braindumps/episodes/mystyle/braindump.md]
@@ -37,6 +37,6 @@ projects:
     because: [braindumps/episodes/pj-signaller/braindump.md]
   - project: agguild
     source: https://github.com/iwaag/pj-agguild.git
-    commit: 73a7c4b403ec72f148de308f76def822087a353a
+    commit: d17a091f97e9c9f656f0c5fa2950f82c34c7733f
     description: "Lets agents at independent sites cooperate over a messenger such as Slack: the guild participant service, the Slack manifest, participation and setup guides, and a review-passage workflow."
     because: [braindumps/episodes/pj-agguild/braindump.md]
