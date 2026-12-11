@@ -9,7 +9,7 @@ projects:
     because: [braindumps/episodes/mystyle/braindump.md]
   - project: ponderer
     source: https://github.com/iwaag/pj-ponderer.git
-    commit: 8ef1ffd1ab3cd51157b71c43ebebd6bfe358b4e6
+    commit: 6f63466ec3bf92d004a5e5044c86de1a88a8e5db
     description: "Conducts discussions between a person and project agents, keeps their archive, and learns from how they went."
     roles: {facilitation: conduct, conversation-archive: true}
     because: [braindumps/episodes/mystyle/braindump.md]
