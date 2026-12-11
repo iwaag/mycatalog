@@ -9,7 +9,7 @@ projects:
     because: [braindumps/episodes/mystyle/braindump.md]
   - project: ponderer
     source: https://github.com/iwaag/pj-ponderer.git
-    commit: a7e56fc2c648cacef71412548e04569848a8bd45
+    commit: 6914f9b0f59db3233710da3743d2b2b229eefbb5
     description: "Conducts discussions between a person and project agents, keeps their archive, and learns from how they went."
     roles: {facilitation: conduct, conversation-archive: true}
     because: [braindumps/episodes/mystyle/braindump.md]
@@ -27,7 +27,7 @@ projects:
     because: [braindumps/episodes/agdev/braindump.md]
   - project: summoner
     source: https://github.com/iwaag/pj-summoner.git
-    commit: 42582c0346638f986a8990d2cb68566c3265e924
+    commit: 17eff2e62da79e7a7a1f97727e917d3a88be80ae
     description: "Proposes an installation's projects from its braindumps and the catalogs it is pointed at, and applies the plan after the person agrees. It also writes the reviews of braindumps and the index of what is not yet real, on request. The core refers to it."
     because: [braindumps/episodes/agdev/braindump.md]
   - project: signaller
