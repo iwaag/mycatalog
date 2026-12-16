@@ -21,13 +21,13 @@ a private Git service. This repository holds the part chosen for publication.
   published (`public` is suggested for publication, `private` is never published) and which
   projects are shared (`agsfx`, `lowerpoly`, `gimmickimg`).
 
-**How to read the reviews.** They cite `wfe` commands, plans and runs of iwaag's own agdev
+**How to read the reviews.** They cite `wfe` commands (now `agdev core`), plans and runs of iwaag's own agdev
 installation, and commit ids of internal repositories. An outside reader cannot reach them. They
 are iwaag's evidence for what was said at the time, not something to follow or reproduce.
 
 The name is fixed: a user's catalog is found at `<user>/mycatalog`, so this one is
 `iwaag/mycatalog`. Naming the user is therefore enough to import iwaag's development style into
-an agdev installation: `wfe summon style iwaag`, or *Import a development style* on the Catalog page.
+an agdev installation: `agdev core summon style iwaag`, or *Import a development style* on the Catalog page.
 
 Earlier this repository had `catalog.yaml` and `mind.yaml`. They were replaced by the two files
 above; an agdev core older than that change cannot read this repository and says so.
@@ -37,10 +37,10 @@ above; an agdev core older than that change cannot read this repository and says
 An installation's projects are described by a summonplan (`ag.summonplan.v1`) in that installation's
 own catalog. To take a project from `projects.yaml`, copy its `project`, `source`, `commit` and
 `roles` into a plan entry with `state: summoned`, and write `because` from your own braindumps (or
-leave it empty). Then `wfe catalog plan put` and `wfe summon apply` (or `agdevctl bootstrap-projects
+leave it empty). Then `agdev core catalog plan put` and `agdev core summon apply` (or `agdevctl bootstrap-projects
 --plan <file>` on a new installation) fetch the public repository at that commit, with its
 submodules, into your installation's Gitea and wire the roles. See agdev's
-`workflow_editor/docs/mycatalog.md` and `workflow_editor/docs/summon.md`.
+`core/docs/mycatalog.md` and `core/docs/summon.md`.
 
 A role is filled by one project per installation. Public repositories need no credential.
 
