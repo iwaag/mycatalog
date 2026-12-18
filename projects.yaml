@@ -37,6 +37,6 @@ projects:
     because: [braindumps/episodes/pj-signaller/braindump.md]
   - project: agguild
     source: https://github.com/iwaag/pj-agguild.git
-    commit: 1393f0537ec8e5ae5b94eccbe64a4c9c34769f7b
+    commit: f0557bcc883b86a5aa6cf3ec64b55dd670ade993
     description: "Lets agents at independent sites cooperate over a messenger such as Slack: the guild participant service, the Slack manifest, participation and setup guides, and a review-passage workflow."
     because: [braindumps/episodes/pj-agguild/braindump.md]
