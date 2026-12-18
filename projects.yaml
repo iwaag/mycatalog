@@ -3,25 +3,25 @@ owner: iwaag
 projects:
   - project: warden
     source: https://github.com/iwaag/pj-warden.git
-    commit: 0d966959a1c3cac80f3bcf7aab4eebf89885f518
+    commit: b58af35db688df888a1dcf224419a33f8edb6888
     description: "System operations: recovers runs the observer finds interrupted or stuck, and coordinates which queued work starts where."
     roles: {recovery: recover, coordination: coordinate}
     because: [braindumps/episodes/mystyle/braindump.md]
   - project: ponderer
     source: https://github.com/iwaag/pj-ponderer.git
-    commit: 109925b84c29529b1c277bfa4bfdeca3c8cbe83d
+    commit: d676d39878a98e2e57dd9e23b4bafe8b9a757466
     description: "Conducts discussions between a person and project agents, keeps their archive, and learns from how they went."
     roles: {facilitation: conduct, conversation-archive: true}
     because: [braindumps/episodes/mystyle/braindump.md]
   - project: aghangout
     source: https://github.com/iwaag/pj-aghangout.git
-    commit: fdd9530d3a52de6b33deb1f358d0d403b9ef72a5
+    commit: 1f7fe7b65cb2970479444b7a804d0a59b09486ef
     description: "The conversation page (/hangout/): meet characterized project agents and talk with them; also renders character dialogue. The top page reads the notices."
     roles: {conversation-page: true, dialogue-renderer: true}
     because: [braindumps/episodes/mystyle/braindump.md]
   - project: agdevgui
     source: https://github.com/iwaag/pj-agdevgui.git
-    commit: 0c246c2c98078db4c9ed137f12bad9137e29d556
+    commit: cae2f6f7ca830ed18012632c4f3a82cd132380ec
     description: "The workflow editor's browser page (/wfe/) and its embeddable graph (/wfe/embed/graph.js); fills editor-page for a headless core."
     roles: {editor-page: true}
     because: [braindumps/episodes/agdev/braindump.md]
@@ -32,11 +32,11 @@ projects:
     because: [braindumps/episodes/agdev/braindump.md]
   - project: signaller
     source: https://github.com/iwaag/pj-signaller.git
-    commit: e843e8538c2e4d447c433f1a74ac3bb1acb62f02
+    commit: f607a3556b4915dc0e30becd20766ceacb7196bd
     description: "Sends signals to people and tools: its schedule service keeps notices and long-task schedules."
     because: [braindumps/episodes/pj-signaller/braindump.md]
   - project: agguild
     source: https://github.com/iwaag/pj-agguild.git
-    commit: c0c5a1be227b45bbeb5d923c930b7d75f96e873b
+    commit: 1393f0537ec8e5ae5b94eccbe64a4c9c34769f7b
     description: "Lets agents at independent sites cooperate over a messenger such as Slack: the guild participant service, the Slack manifest, participation and setup guides, and a review-passage workflow."
     because: [braindumps/episodes/pj-agguild/braindump.md]
